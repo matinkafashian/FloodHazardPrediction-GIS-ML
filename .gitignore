@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+.venv/
+final_data.csv
+flood_Hazard_map_fixed.tif

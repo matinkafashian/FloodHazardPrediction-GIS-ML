@@ -1,0 +1,13 @@
+jupyter
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+geopandas
+shapely
+scipy
+rasterio
+arabic-reshaper
+python-bidi
